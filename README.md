@@ -2,6 +2,7 @@
 
 A local Python chess application where you play against a Stockfish-powered bot and receive real-time and post-game coaching feedback.
 
+Note: This project has been disbanded.
 ---
 
 ## Features
